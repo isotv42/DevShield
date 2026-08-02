@@ -32,3 +32,11 @@ Kaynak kod odaklı tehditler (LuckyWare gibi zararlılar), derleme sistemlerinin
 1. Projeyi bilgisayarınıza klonlayın veya indirin:
    ```bash
    git clone [https://github.com/isotv42/DevShield.git](https://github.com/isotv42/DevShield.git)
+   1. .sln veya .vcxproj dosyasını Visual Studio ile açın.
+   2. Derleme modunu Release | x64 olarak seçin.
+   3. Çözümü derleyin (Ctrl + Shift + B).
+   
+##   🛡️ VirusTotal ve Hatalı Uyarı (False Positive) Bildirimi
+Not: Dinamik tarama yapan web tabanlı Sandbox sistemleri (VirusTotal vb.), klasör yüklemelerinde otomatik test konteynerleri (örn. CTS imajları) çalıştırdığı için hatalı veya şüpheli davranış raporlayabilir.
+
+Projede hiçbir şekilde önceden derlenmiş çalıştırılabilir dosya (.exe) bulunmamaktadır. Kullanıcıların kodları doğrudan GitHub üzerinden incelemesi ve kendi güvenli ortamlarında derlemesi tavsiye edilir.
