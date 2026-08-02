@@ -1,34 +1,34 @@
-# 🛡️ PreBuild Safety Scanner & Cleaner
+# 🛡️ DevShield - PreBuild Safety Scanner & Cleaner
 
-An open-source, lightweight security utility designed to detect, analyze, and purge malicious code injections (such as **LuckyWare** and file-infector worms) from project files (`.vcxproj`, `.csproj`, etc.) before compilation.
-
----
-
-## 🔍 Overview
-
-Source-code-based infections (like *LuckyWare*) target build system configurations (e.g., MSBuild `PreBuildEvent` tags) to inject persistent payloads, shell execution scripts, or process-injection routines into compiled binaries. 
-
-This tool scans project structures statically to flag suspicious XML manipulation, unrecognized network calls, and unauthorized build steps—giving developers full control before hit by execution threats.
+**DevShield**, geliştiriciler ve forum kullanıcıları için tasarlanmış; kaynak kod projelerindeki (`.vcxproj`, `.csproj` vb.) derleme öncesi zararlı kod enjeksiyonlarını (**LuckyWare** ve benzeri dosya bulaşan virüsler/solucanlar) derleme yapılmadan önce tespit eden, analiz eden ve temizleyen açık kaynaklı bir güvenlik aracıdır.
 
 ---
 
-## ✨ Features
+## 🔍 Genel Bakış (Overview)
 
-* **Static Code & XML Analysis:** Scans `.vcxproj` and project configurations for unauthorized `PreBuildEvent` and shell commands.
-* **Multi-Level Risk Assessment:** Categorizes potential threats into `High`, `Medium`, and `Low` risk levels based on heuristic checks.
-* **Automated Cleanup:** Offers clean-up scripts to restore tampered project files safely.
-* **Backup & Recovery System:** Built-in **PADI Sub** module ensures original files are backed up before any modifications occur.
-* **Zero Binary Distro:** Distributed purely as open-source code to ensure 100% transparency.
+Kaynak kod odaklı tehditler (LuckyWare gibi zararlılar), derleme sistemlerinin yapılandırma dosyalarını (örneğin MSBuild `PreBuildEvent` etiketlerini) hedef alarak derlenen çıktıların içine gizlice kod enjekte eder. Bu durum, uygulamanın arka planda zararlı komutlar çalıştırmasına veya işlem enjeksiyonu (process injection) yapmasına neden olur.
+
+**DevShield**, proje yapısını statik olarak tarayarak şüpheli XML değişikliklerini, yetkisiz ağ çağrılarını ve onaylanmamış derleme adımlarını tespit eder. Böylece kod henüz derlenmeden kontrolü tamamen geliştiriciye verir.
 
 ---
 
-## 🚀 How to Build & Run
+## ✨ Öne Çıkan Özellikler
 
-### Prerequisites
-* Visual Studio 2022 / C++ or C# Build Tools (depending on your setup)
-* Windows 10/11
+* **Statik Kod & XML Analizi:** `.vcxproj` ve proje yapılandırma dosyalarını tarayarak yetkisiz `PreBuildEvent` ve shell komutlarını tespit eder.
+* **Çok Seviyeli Risk Değerlendirmesi:** Sezgisel (heuristic) tarama ile potansiyel tehditleri `Yüksek`, `Orta` ve `Düşük` risk seviyelerine ayırır.
+* **Otomatik Temizleme:** Kurcalanmış proje dosyalarını güvenle orijinal haline getirmek için temizleme modülü sunar.
+* **Yedekleme ve Kurtarma Sistemi:** Entegre **PADI Sub** modülü sayesinde dosyalarda herhangi bir değişiklik yapılmadan önce orijinallerini güvenli bir şekilde yedekler.
+* **Sıfır Binary Dağıtımı:** %100 şeffaflık sağlamak amacıyla proje sadece açık kaynak kod olarak sunulmaktadır (İçinde derlenmiş `.exe` barındırmaz).
 
-### Building from Source
-1. Clone or download this repository:
+---
+
+## 🚀 Kurulum ve Derleme (How to Build)
+
+### Gereksinimler
+* Visual Studio 2022 / C++ veya C# Derleme Araçları
+* Windows 10 / 11
+
+### Kaynak Koptan Derleme Adımları
+1. Projeyi bilgisayarınıza klonlayın veya indirin:
    ```bash
-   git clone [https://github.com/YOUR_USERNAME/YOUR_REPO_NAME.git](https://github.com/YOUR_USERNAME/YOUR_REPO_NAME.git)
+   git clone [https://github.com/isotv42/DevShield.git](https://github.com/isotv42/DevShield.git)
